@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+
+# your own — never commit these
+glossary.txt
+corrections.json
+transcripts.jsonl
+*.wav
+*.m4a

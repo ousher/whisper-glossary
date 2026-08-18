@@ -1,0 +1,1 @@
+Přepis technické diskuze. Terms: Kubernetes, Docker, GitHub, GitLab, DNS, DMARC, SPF, DKIM, TLS, VPN, SQL, API, CI/CD, backend, frontend, deployment, commit, pull request, endpoint, middleware, refactoring, závislosti, nasazení, zranitelnost, protokol, autentizace, šifrování, certifikát, doména, subdoména, konfigurace, repozitář.

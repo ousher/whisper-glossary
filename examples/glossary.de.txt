@@ -1,0 +1,1 @@
+Transkript einer technischen Besprechung. Terms: Kubernetes, Docker, GitHub, GitLab, DNS, DMARC, SPF, DKIM, TLS, VPN, SQL, API, CI/CD, Backend, Frontend, Deployment, Commit, Pull Request, Endpunkt, Middleware, Refactoring, Abhängigkeiten, Bereitstellung, Schwachstelle, Protokoll, Authentifizierung, Verschlüsselung, Zertifikat, Domäne, Subdomäne, Konfiguration, Repository.
